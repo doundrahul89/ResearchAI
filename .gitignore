@@ -1,0 +1,38 @@
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Private research data
+evaluation_data/
+evaluation_results/
+*.pdf
+
+# Model caches
+.cache/
+models/
+
+# Temporary files
+*.log
+*.tmp
