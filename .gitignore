@@ -1,38 +1,78 @@
 
-# Virtual environments
+# ==========================================
+# VIRTUAL ENVIRONMENTS
+# ==========================================
+
 venv/
 .venv/
 env/
 
-# API keys and secrets
+
+# ==========================================
+# API KEYS AND SECRETS
+# ==========================================
+
 .env
 .env.*
 !.env.example
+
 .streamlit/secrets.toml
 
-# Python cache
+
+# ==========================================
+# PYTHON CACHE
+# ==========================================
+
 __pycache__/
 *.pyc
 *.pyo
 .pytest_cache/
 
-# IDE files
+
+# ==========================================
+# DEVELOPMENT ENVIRONMENT
+# ==========================================
+
 .vscode/
 .idea/
 
-# Operating system files
-.DS_Store
-Thumbs.db
 
-# Private research data
+# ==========================================
+# PRIVATE RESEARCH DATA
+# ==========================================
+
 evaluation_data/
 evaluation_results/
 *.pdf
 
-# Model caches
+
+# ==========================================
+# MODEL CACHE
+# ==========================================
+
 .cache/
 models/
 
-# Temporary files
+
+# ==========================================
+# LOCAL DEPENDENCY BACKUP
+# ==========================================
+
+requirements-local.txt
+
+
+# ==========================================
+# OPERATING SYSTEM FILES
+# ==========================================
+
+.DS_Store
+Thumbs.db
+
+
+# ==========================================
+# TEMPORARY FILES
+# ==========================================
+
 *.log
 *.tmp
+*.bak
